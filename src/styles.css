@@ -1,0 +1,7 @@
+/* Reset global */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%; /* Garante que o app ocupe 100% da altura */
+    box-sizing: border-box;
+  }

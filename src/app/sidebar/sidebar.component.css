@@ -1,0 +1,30 @@
+nav {
+    padding-top: 20px;
+  }
+  
+  ul {
+    list-style-type: none; /* Remove as bolinhas */
+    padding: 0;
+    margin: 0;
+  }
+  
+  li a {
+    display: block;        /* Ocupa a largura toda */
+    padding: 15px 20px;
+    color: #333;
+    text-decoration: none; /* Remove o sublinhado */
+    font-weight: 500;
+    border-left: 4px solid transparent; /* Borda invisível para o hover */
+    transition: all 0.3s;
+    /* Novas propriedades */
+  font-size: 1.5rem;    /* Aumenta um pouco a fonte */
+  font-weight: 600;     /* Deixa em negrito (bold) */
+  cursor: pointer;      /* Força a mãozinha 👆 */
+  }
+  
+  /* Quando passar o mouse ou estiver ativo */
+  li a:hover, li a.ativo {
+    background-color: #e8eaf6; /* Um azul bem clarinho */
+    color: #3f51b5;            /* A mesma cor do header */
+    border-left-color: #3f51b5;
+  }

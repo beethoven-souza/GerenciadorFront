@@ -1,0 +1,22 @@
+<div class="container-tarefas">
+    <h2>Minhas Tarefas</h2>
+  
+    <div class="lista">
+      <div *ngFor="let tarefa of tarefas" class="card-tarefa">
+        
+        <div class="checkbox-area">
+          <input type="checkbox" [checked]="tarefa.concluida">
+        </div>
+  
+        <div class="info-tarefa">
+          <h3>{{ tarefa.nome }}</h3>
+          <p *ngIf="tarefa.descricao">{{ tarefa.descricao }}</p>
+        </div>
+  
+        <span class="badge" [class.feito]="tarefa.concluida">
+          {{ tarefa.concluida ? 'Concluída' : 'Pendente' }}
+        </span>
+        
+      </div>
+    </div>
+  </div>

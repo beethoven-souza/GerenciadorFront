@@ -1,0 +1,71 @@
+.container-tarefas {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  .lista {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Espaço entre os cartões */
+  }
+  
+  .card-tarefa {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05); /* Sombra suave */
+    transition: transform 0.2s;
+    border-left: 5px solid #ff5722; /* Uma cor de destaque para Pendente */
+  }
+  
+  .card-tarefa:hover {
+    transform: translateY(-2px); /* Efeito de levantar ao passar o mouse */
+    box-shadow: 0 8px 12px rgba(0,0,0,0.1);
+  }
+  
+  .checkbox-area {
+    margin-right: 20px;
+  }
+  
+  input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+  }
+  
+  .info-tarefa {
+    flex-grow: 1; /* Ocupa o espaço disponível */
+  }
+  
+  .info-tarefa h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #333;
+  }
+  
+  .info-tarefa p {
+    margin: 5px 0 0;
+    color: #666;
+    font-size: 0.9rem;
+  }
+  
+  /* Estilo para quando a tarefa está Concluída */
+  .badge {
+    font-size: 0.8rem;
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: #eee;
+    color: #666;
+    font-weight: bold;
+  }
+  
+  .badge.feito {
+    background: #e8f5e9;
+    color: #2e7d32;
+  }
+  
+  /* Muda a borda do cartão se estiver concluído (opcional, requer lógica no HTML) */
+  /* Mas por enquanto, vamos deixar assim! */
