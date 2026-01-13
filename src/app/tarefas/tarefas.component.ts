@@ -6,12 +6,11 @@ import { TarefasService } from '../services/tarefas.service';
 @Component({
   selector: 'app-tarefas',
   standalone: true,
-  imports: [CommonModule], 
+  imports: [CommonModule],
   templateUrl: './tarefas.component.html',
-  styleUrl: './tarefas.component.css'
+  styleUrl: './tarefas.component.css',
 })
 export class TarefasComponent implements OnInit {
-  
   // Aqui guardaremos a lista de tarefas que virá da API
   tarefas: Tarefa[] = [];
 
@@ -24,5 +23,12 @@ export class TarefasComponent implements OnInit {
       this.tarefas = dados;
       console.log(this.tarefas); // Para vermos no console do navegador se chegou
     });
+  }
+
+  onCheckboxChange(tarefa: Tarefa) {
+    // Como inverter o valor atual de tarefa.concluida?
+    tarefa.concluida = !tarefa.concluida;
+
+    // Aqui embaixo vamos chamar o serviço depois...
   }
 }
