@@ -29,6 +29,8 @@ export class TarefasComponent implements OnInit {
     // Como inverter o valor atual de tarefa.concluida?
     tarefa.concluida = !tarefa.concluida;
 
-    // Aqui embaixo vamos chamar o serviço depois...
+    this.tarefasService.editarTarefa(tarefa).subscribe((tarefaAtualizada) => {
+      console.log('Tarefa atualizada:', tarefaAtualizada);
+    });
   }
 }
